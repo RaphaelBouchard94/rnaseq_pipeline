@@ -1,8 +1,4 @@
-# RNA-seq pipeline: FASTQ -> quality control -> salmon -> DESeq2
-
-Short scripts, run one after the other. Each one does a single step, reads from one
-folder and writes to the next. Every script starts with a comment block that says what
-it does, what it reads and what it writes.
+# RNA-seq pipeline for whirling disease project
 
 ## Folder layout
 
